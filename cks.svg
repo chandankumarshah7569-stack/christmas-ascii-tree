@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="40" viewBox="0 0 64 40" role="img" aria-label="CKS monogram">
+<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff2c2"/><stop offset=".58" stop-color="#f5cc7d"/><stop offset="1" stop-color="#bd8547"/></linearGradient></defs>
+<rect x="1" y="1" width="62" height="38" rx="6" fill="#091327" stroke="url(#gold)" stroke-opacity=".8"/>
+<path d="M10 11H7v18h3M54 11h3v18h-3" fill="none" stroke="#a3e4df" stroke-width="1.5" stroke-linecap="square"/>
+<g fill="none" stroke="url(#gold)" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="round">
+<path d="M23 13h-7l-3 3v8l3 3h7M28 13v14m0-6 10-8m-8 8 8 6M51 13h-8l-2.5 3v2l2.5 2h5l3 2v2l-3 3h-7"/>
+</g><path d="M15 33H49" stroke="#d6ad64" stroke-opacity=".52" stroke-width=".8"/>
+</svg>
